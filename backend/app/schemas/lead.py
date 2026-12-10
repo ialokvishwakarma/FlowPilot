@@ -20,6 +20,10 @@ class LeadResponse(BaseModel):
     status: str
     priority: str
     created_at: datetime
+    intent: Optional[str] = None
+    category: Optional[str] = None
+    summary: Optional[str] = None
+    recommended_action: Optional[str] = None
 
     model_config = {"from_attributes": True}
 
